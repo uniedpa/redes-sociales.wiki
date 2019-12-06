@@ -8,6 +8,8 @@ Acá voy anotando las ideas que tengo para este proyecto.
 1. Publicación 
 1. Medición de resultados 
 
+Quiero hacer fácil para el cliente aprobar o señalar cambios a un tweet, y automatizar la publicación o la programación de la publicación.
+
 ## Flujo de trabajo
 
 1. Redacto un tweet, obtengo o desarollo un adjunto (Imagen, Video, Enlace, etc.) 
