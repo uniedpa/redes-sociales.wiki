@@ -10,8 +10,6 @@ Acá voy anotando las ideas que tengo para este proyecto.
 
 ## Flujo de trabajo
 
-https://www.surfer.com/videos/torren-martyn-on-two-fins-at-pumping-greenbush-is-must-see-tv/
-
 1. Redacto un tweet, obtengo o desarollo un adjunto (Imagen, Video, Enlace, etc.) 
 1. Creo un draft del tweet 
 1. Obtengo un preview del tweet
